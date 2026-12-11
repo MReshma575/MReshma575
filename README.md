@@ -58,6 +58,10 @@ DevOps engineer with 4+ years of enterprise experience across healthcare, bankin
 
 Kaiser Permanente (current) · Kennesaw State University · Bank of America · S2Tech
 
+## What I'm learning
+
+- Preparing for the Certified Kubernetes Administrator (CKA), deepening hands-on Kubernetes administration skills.
+
 ## Get in touch
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/reshma575)
